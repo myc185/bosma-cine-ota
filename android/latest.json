@@ -3,16 +3,18 @@
   "platform": "android",
   "appId": "com.bosma.cine",
   "appName": "Bosma Cine",
-  "versionName": "1.0.1",
-  "versionCode": 2,
+  "versionName": "1.0.2",
+  "versionCode": 3,
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "apkSizeBytes": 0,
-  "apkSizeLabel": "",
-  "sha256": "",
-  "downloadPageUrl": "https://www.pgyer.com/",
+  "apkSizeBytes": 9639663,
+  "apkSizeLabel": "9.2 MB",
+  "sha256": "6b61da207369757d793c305efd4b9dba8905c1c8201d523099f7874f76c583b0",
+  "downloadPageUrl": "https://www.pgyer.com/bosmacine",
   "releaseNotes": [
-    "Bosma Cine 初始公开版本基线"
+    "1. 应用正式更名为 Bosma Cine（com.bosma.cine）",
+    "2. 新增关于页、隐私政策、用户协议与首次隐私授权弹窗",
+    "3. 新增应用内检查更新与蒲公英自动发版闭环"
   ],
-  "publishedAt": "2026-12-26T05:30:00Z"
+  "publishedAt": "2026-12-26T06:16:20.477Z"
 }
